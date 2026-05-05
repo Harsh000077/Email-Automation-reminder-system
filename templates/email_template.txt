@@ -1,0 +1,14 @@
+Subject: Reminder - Action Required
+
+Hello {name},
+
+We hope you are doing well.
+
+This is a reminder regarding your pending task at {company}.
+
+Please take the necessary action at the earliest.
+
+If you have already completed the task, kindly ignore this message.
+
+Best Regards,  
+Automation Team
